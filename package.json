@@ -37,9 +37,11 @@
     "semver@7.5.2": "^7.8.6",
     "micromatch": "^4.0.8",
     "yaml@2.3.1": "^2.8.3",
-    "glob@7.2.3": "^14.0.6",
     "@typescript-eslint/typescript-estree": {
       "minimatch": "^11.0.8"
+    },
+    "rimraf": {
+      "glob": "^14.0.6"
     }
   },
   "devDependencies": {
