@@ -33,7 +33,16 @@
   },
   "overrides": {
     "@actions/http-client": "^3.0.2",
-    "undici": "^6.28.1"
+    "undici": "^6.29.2",
+    "semver@7.5.2": "^7.8.6",
+    "micromatch": "^4.0.8",
+    "yaml@2.3.1": "^2.8.3",
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.8"
+    },
+    "rimraf": {
+      "glob": "^14.0.6"
+    }
   },
   "devDependencies": {
     "@commitlint/cli": "^17.6.7",
